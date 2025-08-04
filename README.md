@@ -21,7 +21,7 @@ Este projeto implementa um sistema simples de filas de mensagens usando Python c
 1. Clone o repositório:
 
 ```bash
-git clone [URL-DO-SEU-REPOSITÓRIO]
+git clone https://github.com/AgnesGB/DSD-Atividade5
 cd DSD-Atividade5
 ```
 
