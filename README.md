@@ -147,6 +147,17 @@ python api_gateway.py
 
 # Terminal 2: Execute o script de teste
 python test.py
+
+# Terminal 2: Mande uma mensagem direta pelo producer
+python producer.py "Esta é uma mensagem de teste direta"  
+
+# Terminal 2: Mande uma mensagem direta pela api
+Invoke-RestMethod -Uri http://localhost:5000/send -Method Post -Body '{"message": "Mensagem enviada pela API"}' -ContentType "application/json" 
+
+# Terminal 2: Mande uma mensagem por um cliente remoto
+python remote_client.py localhost
+
+```
 ```
 
 Observe o Terminal 1 para ver as mensagens sendo processadas.
