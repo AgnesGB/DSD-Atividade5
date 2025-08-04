@@ -1,0 +1,2 @@
+URL Pública: https://ddfc72b79e06.ngrok-free.app
+Comando para conectar: python remote_client.py ddfc72b79e06.ngrok-free.app 80
